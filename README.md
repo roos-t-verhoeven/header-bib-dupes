@@ -1,0 +1,1 @@
+Scans gzipped email header and BibTeX citation logs using only the Python standard library, printing duplicate citation keys as plain text lines.
